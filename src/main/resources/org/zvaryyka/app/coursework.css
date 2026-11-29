@@ -1,0 +1,70 @@
+.root {
+    -fx-font-size: 14px;
+    -fx-background-color: #f4f7fa;
+    -fx-accent: #235db0;
+    -fx-focus-color: #235db0;
+}
+
+.sidebar {
+    -fx-padding: 22 12 20 16;
+    -fx-background-color: #e7eef6;
+}
+
+.sidebar .list-view {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.sidebar .list-cell {
+    -fx-background-color: transparent;
+    -fx-background-radius: 5;
+    -fx-padding: 9 7 9 7;
+}
+
+.sidebar .list-cell:filled:hover {
+    -fx-background-color: #d8e5f6;
+}
+
+.sidebar .list-cell:filled:selected {
+    -fx-background-color: #235db0;
+    -fx-text-fill: white;
+}
+
+.sidebar .list-view:focused .list-cell:filled:selected {
+    -fx-border-color: #172b47;
+    -fx-border-radius: 5;
+}
+
+.workspace,
+.workspace > .viewport {
+    -fx-background-color: transparent;
+}
+
+.task-pane {
+    -fx-padding: 22 24 24 24;
+}
+
+.task-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #172b47;
+}
+
+.section-title {
+    -fx-font-weight: bold;
+    -fx-text-fill: #172b47;
+}
+
+.primary-button {
+    -fx-base: #245eaa;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.result-area {
+    -fx-font-family: monospace;
+}
+
+.result-area .content {
+    -fx-background-color: #edf3fa;
+}

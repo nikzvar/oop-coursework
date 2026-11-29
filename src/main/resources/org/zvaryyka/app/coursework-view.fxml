@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="org.zvaryyka.app.CourseworkController"
+            stylesheets="@coursework.css">
+    <left>
+        <VBox prefWidth="235" spacing="10" styleClass="sidebar">
+            <Label text="Задания" styleClass="section-title"/>
+            <ListView fx:id="taskList" accessibleText="Задания" VBox.vgrow="ALWAYS"/>
+        </VBox>
+    </left>
+    <center>
+        <ScrollPane fx:id="taskHost" fitToWidth="true" fitToHeight="true" hbarPolicy="NEVER"
+                    styleClass="workspace"/>
+    </center>
+</BorderPane>
